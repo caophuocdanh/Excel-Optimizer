@@ -1,0 +1,1 @@
+pyinstaller --noconsole --onefile --add-data "icon.ico;." --icon=icon.ico --name="ExcelOptimizer" main.py
